@@ -1,20 +1,21 @@
-# Nightcap Homebrew Tap
+# Abdo-codes Homebrew Tap
 
-Homebrew cask for [Nightcap](https://github.com/Abdo-codes/Nightcap).
+Homebrew casks for macOS apps by [Abdo-codes](https://github.com/Abdo-codes).
 
-Install Nightcap with:
+## Available Casks
 
-```bash
-brew install --cask Abdo-codes/tap/nightcap
-```
+| Cask | Description | Install |
+| --- | --- | --- |
+| `disksage` | Safe macOS menu bar app for reclaiming developer disk space | `brew install --cask Abdo-codes/tap/disksage` |
+| `nightcap` | Keep your Mac awake while specific apps are running | `brew install --cask Abdo-codes/tap/nightcap` |
 
 Or tap the repository first:
 
 ```bash
 brew tap Abdo-codes/tap
-brew install --cask nightcap
+brew install --cask disksage
 ```
 
-Nightcap releases are signed, notarized, and published from
-[Abdo-codes/Nightcap](https://github.com/Abdo-codes/Nightcap). The release
-workflow updates `Casks/nightcap.rb` after each tagged release.
+Releases for [DiskSage](https://github.com/Abdo-codes/DiskSage) and
+[Nightcap](https://github.com/Abdo-codes/Nightcap) are Developer ID signed and
+notarized by Apple.
