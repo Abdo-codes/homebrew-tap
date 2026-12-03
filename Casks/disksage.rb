@@ -12,7 +12,7 @@ cask "disksage" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "DiskSage.app"
   binary "#{appdir}/DiskSage.app/Contents/MacOS/DiskSage", target: "disksage"
