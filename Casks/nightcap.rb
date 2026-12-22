@@ -1,6 +1,6 @@
 cask "nightcap" do
-  version "1.0"
-  sha256 "8a36d5d7773290396d088305c0fdf87b06816b07b4fa38bf22973039cac9b6c3"
+  version "1.1.1"
+  sha256 "3c4b937e3ec85cee0434fc9235031094008fcfc80d8caf8b1a3b9b0156dfd41e"
 
   url "https://github.com/Abdo-codes/Nightcap/releases/download/v#{version}/Nightcap-#{version}.zip"
   name "Nightcap"
